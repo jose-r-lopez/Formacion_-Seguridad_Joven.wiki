@@ -41,6 +41,7 @@ _Un curso para detectar webs problemáticas_
 _Un curso para pelear contra el ciberacoso_
 
 * [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/P74_Atalaya/P74%20Atalaya.%20Bullying.pdf?raw=true)
+* [Lista de reproducción con los videos de la presentación en YouTube](https://www.youtube.com/watch?v=HGs4c32jyFg&list=PL8v8CMTNtRtiTEHtQNzUid5dLb_Gz8kpR)
 
 ## 3️⃣ Rango 3 (Cabo)
 
