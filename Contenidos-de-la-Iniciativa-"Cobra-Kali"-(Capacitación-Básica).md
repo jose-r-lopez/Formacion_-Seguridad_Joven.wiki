@@ -12,6 +12,7 @@ Aquí podrás encontrar todos los materiales divididos por niveles de esta inici
 
 # Capacitación Básica: La escuela de "Marinería Hacker"
 
+![](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/Imagenes/Marineria.jpg)
 ## Rango 1 (Marinero)
 
 ### _F-31 "Descubierta"_: Investigar redes sociales
@@ -50,7 +51,27 @@ Un curso de ciberseguridad en general para tu día a día y el de los tuyos
 
 # Capacitación Avanzada: La academia de "Oficiales Hacker"
 
+![](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/Imagenes/Oficialidad.jpg)
+
 ## Rango 1 (Sargento)
 
+### P-45 "Audaz": Fraudes y timos cibernéticos
+
+* [Curso completo](https://uniovix.uniovi.es/course/view.php?id=72)
+* [Canal de YouTube](https://www.youtube.com/@j.m.redondo8618/)
+
+### A-21 "Poseidón": OSINT
+
+* Curso (versión inicial)
+
 ## Rango 2 (Suboficial Mayor)
+
+### S-81 "Isaac Peral": Seguridad de Sistemas Informáticos
+
+* [Curso completo](https://ocw.uniovi.es/course/view.php?id=98)
+* [Canal de YouTube](https://www.youtube.com/@JoseRedondo-dj7xk)
+
+### L-62 "Princesa de Asturias": Administración de Sistemas Operativos
+
+* [Curso completo](https://ocw.uniovi.es/course/view.php?id=99)
 
