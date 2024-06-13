@@ -18,37 +18,44 @@ Aquí podrás encontrar todos los materiales divididos por niveles de esta inici
 
 ### _F-31 "Descubierta"_: Investigar redes sociales
 
-Un curso de técnicas de investigación para RRSS
+_Un curso de técnicas de investigación para RRSS_
+
 * Materiales
 
 ### _R-11 "Príncipe de Asturias"_: Virtualización
 
-Un curso de creación y uso de máquinas virtuales
+_Un curso de creación y uso de máquinas virtuales_
 
 * Materiales
 
 ## 2️⃣ Rango 2 (Marinero de Primera)
 
 ### _S-64 "Narval"_: Investigación de webs
-Un curso para detectar webs problemáticas
+
+_Un curso para detectar webs problemáticas_
 
 * Materiales
 
 ### P-74 "Atalaya": Ataques contra personas
-Un curso para pelear contra el ciberacoso
+
+_Un curso para pelear contra el ciberacoso_
 
 * Materiales
 
 ## 3️⃣ Rango 3 (Cabo)
 
 ### F-74 "Asturias": Ciberseguridad general
-Un curso de ciberseguridad en general para tu día a día y el de los tuyos
+
+_Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 
 * Presentación
 * [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * Ejercicios del módulo de Ataque
 * Módulo de Defensa
 * Ejercicio del módulo de Defensa
+
+
+***
 
 # 🫡 Capacitación Avanzada: La academia de "Oficiales Hacker"
 
