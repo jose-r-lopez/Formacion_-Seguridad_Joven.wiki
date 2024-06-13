@@ -40,7 +40,7 @@ _Un curso para detectar webs problemáticas_
 
 _Un curso para pelear contra el ciberacoso_
 
-* Materiales
+* [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/P74_Atalaya/P74%20Atalaya.%20Bullying.pdf?raw=true)
 
 ## 3️⃣ Rango 3 (Cabo)
 
@@ -48,7 +48,7 @@ _Un curso para pelear contra el ciberacoso_
 
 _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 
-* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Presentacion.pdf)
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Presentacion.pdf?raw=true)
 * [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * Ejercicios del módulo de Ataque
 * Módulo de Defensa
