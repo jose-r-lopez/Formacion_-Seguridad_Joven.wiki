@@ -10,10 +10,11 @@ Aquí podrás encontrar todos los materiales divididos por niveles de esta inici
 
 **¡Listo! ¡Vamos!**
 
-# Capacitación Básica: La escuela de "Marinería Hacker"
+# 🪖 Capacitación Básica: La escuela de "Marinería Hacker"
 
 ![](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/Imagenes/Marineria.jpg)
-## Rango 1 (Marinero)
+
+## 1️⃣ Rango 1 (Marinero)
 
 ### _F-31 "Descubierta"_: Investigar redes sociales
 
@@ -26,7 +27,7 @@ Un curso de creación y uso de máquinas virtuales
 
 * Materiales
 
-## Rango 2 (Marinero de Primera)
+## 2️⃣ Rango 2 (Marinero de Primera)
 
 ### _S-64 "Narval"_: Investigación de webs
 Un curso para detectar webs problemáticas
@@ -38,22 +39,22 @@ Un curso para pelear contra el ciberacoso
 
 * Materiales
 
-## Rango 3 (Cabo)
+## 3️⃣ Rango 3 (Cabo)
 
-F-74 "Asturias": Ciberseguridad general
+### F-74 "Asturias": Ciberseguridad general
 Un curso de ciberseguridad en general para tu día a día y el de los tuyos
 
 * Presentación
-* Módulo de Ataque
+* [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * Ejercicios del módulo de Ataque
 * Módulo de Defensa
 * Ejercicio del módulo de Defensa
 
-# Capacitación Avanzada: La academia de "Oficiales Hacker"
+# 🫡 Capacitación Avanzada: La academia de "Oficiales Hacker"
 
 ![](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/Imagenes/Oficialidad.jpg)
 
-## Rango 1 (Sargento)
+## 1️⃣ Rango 1 (Sargento)
 
 ### P-45 "Audaz": Fraudes y timos cibernéticos
 
@@ -64,7 +65,7 @@ Un curso de ciberseguridad en general para tu día a día y el de los tuyos
 
 * [Curso (versión inicial)](https://ocw.uniovi.es/pluginfile.php/12071/mod_label/intro/OSINT.%20Trabajos.%20ES.pdf)
 
-## Rango 2 (Suboficial Mayor)
+## 2️⃣ Rango 2 (Suboficial Mayor)
 
 ### S-81 "Isaac Peral": Seguridad de Sistemas Informáticos
 
