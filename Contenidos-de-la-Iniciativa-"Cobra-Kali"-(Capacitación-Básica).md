@@ -2,13 +2,13 @@
 
 Aquí podrás encontrar todos los materiales divididos por niveles de esta iniciativa para dotar a todo el mundo que quiera, sin necesidad de conocimientos previos, de las capacidades necesarias para defenderse contra distintos ciberataques. La idea es trabajar en estas 5 capacidades
 
-* Mejora de las capacidades para resistir ataques
-* Detectar ataques
-* Estar en posición de no recibir ataques ("No be there")
-* Entender técnicas de engaño de los delincuentes...y usar alguna para defenderte
-* Bloquear y expulsar delincuentes
+* **Mejora** de las capacidades para resistir ataques
+* **Detectar** ataques
+* Estar en posición de **no recibir** ataques ("No be there")
+* Entender técnicas de **engaño** de los delincuentes...y usar alguna para defenderte
+* **Bloquear y expulsar** delincuentes
 
-¡Listo! ¡Vamos!
+**¡Listo! ¡Vamos!**
 
 # Capacitación Básica: La escuela de "Marinería Hacker"
 
@@ -62,7 +62,7 @@ Un curso de ciberseguridad en general para tu día a día y el de los tuyos
 
 ### A-21 "Poseidón": OSINT
 
-* Curso (versión inicial)
+* [Curso (versión inicial)](https://ocw.uniovi.es/pluginfile.php/12071/mod_label/intro/OSINT.%20Trabajos.%20ES.pdf)
 
 ## Rango 2 (Suboficial Mayor)
 
