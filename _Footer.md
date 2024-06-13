@@ -1,0 +1,1 @@
+**José Manuel Redondo López**. _Iniciativa "Cobra Kali"_ (Capacitación basica)
