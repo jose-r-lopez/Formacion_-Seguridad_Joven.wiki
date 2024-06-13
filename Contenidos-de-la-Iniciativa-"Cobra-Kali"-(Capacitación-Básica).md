@@ -48,7 +48,7 @@ _Un curso para pelear contra el ciberacoso_
 
 _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 
-* Presentación
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Presentacion.pdf)
 * [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * Ejercicios del módulo de Ataque
 * Módulo de Defensa
