@@ -63,7 +63,7 @@ _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 * [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * [Ejercicios del módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/F74.%20Ejercicios%20Ataque.pdf?raw=true)
 * [Módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Defensa.pdf)
-* Ejercicio del módulo de Defensa
+* [Ejercicios del módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/F74.%20Ejercicios%20Defensa.pdf?raw=true)
 
 ### F-83 "Numancia": Vigilando las redes
 
