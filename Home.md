@@ -101,3 +101,15 @@ _Un curso para entender como funciona la red y poder localizar máquinas y servi
 
 * [Curso completo](https://ocw.uniovi.es/course/view.php?id=99)
 
+## 3️⃣ Rango 3 (Capitán de Fragata)
+
+### F-113 "Menéndez de Avilés": Platform Engineering Seguro
+
+* [Guía del INCIBE basada en lo que se desarrollará en este curso](https://www.incibe.es/emprendimiento/publicaciones/guias-y-estudios/estudios/como-construir-software-seguro-para-mi-startup)
+
+## 4️⃣ Rango 4 (Almirante)
+
+### D-73 "Blas de Lezo": Seguridad en Infraestructuras
+
+* Guía del INCIBE para la construcción de infraestructuras seguras basado en lo desarrollado en este curso
+* Guía del INCIBE para la defensa de endpoints basado en lo desarrollado en este curso
