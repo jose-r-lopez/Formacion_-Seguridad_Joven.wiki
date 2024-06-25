@@ -20,7 +20,7 @@ Aquí podrás encontrar todos los materiales divididos por niveles de esta inici
 
 _Un curso de técnicas de investigación para RRSS_
 
-* Materiales
+* [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F31_Descubierta/F31%20Descubierta.%20Redes%20Sociales.pdf?raw=true)
 
 ### _R-11 "Príncipe de Asturias"_: Virtualización
 
