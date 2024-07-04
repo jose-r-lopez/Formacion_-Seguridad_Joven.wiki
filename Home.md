@@ -34,7 +34,7 @@ _Un curso de creación y uso de máquinas virtuales_
 
 _Un curso para detectar webs problemáticas_
 
-* Materiales
+* [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/S64_Narval/S64%20Narval.%20Investigar%20Webs.pdf?raw=true)
 
 ### M-31 "Segura": Entendiendo la mente del crimen
 
