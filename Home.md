@@ -65,6 +65,13 @@ _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 * [Módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Defensa.pdf)
 * [Ejercicios del módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/F74.%20Ejercicios%20Defensa.pdf?raw=true)
 
+### "Nautilus": Ciber-spotting
+
+_Un curso para "entrenar el ojo" cazando fraudes_
+
+* Materiales
+
+
 ### F-83 "Numancia": Vigilando las redes
 
 _Un curso para entender como funciona la red y poder localizar máquinas y servicios en ellas_
