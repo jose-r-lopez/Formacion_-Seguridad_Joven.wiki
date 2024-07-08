@@ -62,7 +62,7 @@ _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 * [Manejo básico de máquinas virtuales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Importaci%C3%B3n%20y%20manejo%20b%C3%A1sico%20de%20m%C3%A1quinas%20virtuales.pdf?raw=true)
 * [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Ataque.pdf?raw=true)
 * [Ejercicios del módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/F74.%20Ejercicios%20Ataque.pdf?raw=true)
-* [Módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Defensa.pdf)
+* [Módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/Defensa.pdf?raw=true)
 * [Ejercicios del módulo de Defensa](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F74_Asturias/F74.%20Ejercicios%20Defensa.pdf?raw=true)
 
 ### "Nautilus": Ciber-spotting
