@@ -22,11 +22,12 @@ _Un curso de técnicas de investigación para RRSS_
 
 * [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F31_Descubierta/F31%20Descubierta.%20Redes%20Sociales.pdf?raw=true)
 
-### _R-11 "Príncipe de Asturias"_: Virtualización
+### _R-11 "Príncipe de Asturias"_: Introducción a la Virtualización
 
 _Un curso de creación y uso de máquinas virtuales_
 
-* Materiales
+* [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/R11_Principe/R11%20Principe%20de%20Asturias.%20MVs.pdf?raw=true)
+* [Guía de instalación de máquinas virtuales complementaria, para saber más](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/R11_Principe/R11%20Gu%C3%ADa%20paso%20a%20paso%20de%20creaci%C3%B3n%20de%20una%20m%C3%A1quina%20virtual.pdf?raw=true)
 
 ## 2️⃣ Rango 2 (Marinero de Primera)
 
@@ -40,7 +41,7 @@ _Un curso para detectar webs problemáticas_
 
 _Un curso para entender las técnicas y tácticas de engaño de los cibercriminales_
 
-* Materiales
+* Materiales (_Proximamente_)
 * [Ejemplos desarrollados de ciberdelitos reales "True Crime"](https://github.com/jose-r-lopez/Fraudes-y-Timos/wiki)
 
 ### P-74 "Atalaya": Ataques contra personas
@@ -69,14 +70,14 @@ _Un curso de ciberseguridad en general para tu día a día y el de los tuyos_
 
 _Un curso para "entrenar el ojo" cazando fraudes_
 
-* Materiales
+* Materiales (_Proximamente_)
 
 
 ### F-83 "Numancia": Vigilando las redes
 
 _Un curso para entender como funciona la red y poder localizar máquinas y servicios en ellas_
 
-* Materiales
+* Materiales (_Proximamente_)
 
 
 ***
@@ -118,5 +119,5 @@ _Un curso para entender como funciona la red y poder localizar máquinas y servi
 
 ### D-73 "Blas de Lezo": Seguridad en Infraestructuras
 
-* Guía del INCIBE para la construcción de infraestructuras seguras basado en lo desarrollado en este curso
-* Guía del INCIBE para la defensa de endpoints basado en lo desarrollado en este curso
+* Guía del INCIBE para la construcción de infraestructuras seguras basado en lo desarrollado en este curso (_Proximamente_)
+* Guía del INCIBE para la defensa de endpoints basado en lo desarrollado en este curso (_Proximamente_)
