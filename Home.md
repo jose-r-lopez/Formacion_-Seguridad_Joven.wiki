@@ -41,7 +41,7 @@ _Un curso para detectar webs problemáticas_
 
 _Un curso para entender las técnicas y tácticas de engaño de los cibercriminales_
 
-* Materiales (_Proximamente_)
+* [Materiales](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/M31_Segura/M31%20Segura.pdf?raw=true)
 * [Ejemplos desarrollados de ciberdelitos reales "True Crime"](https://github.com/jose-r-lopez/Fraudes-y-Timos/wiki)
 
 ### P-74 "Atalaya": Ataques contra personas
