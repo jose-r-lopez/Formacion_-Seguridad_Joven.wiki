@@ -77,7 +77,7 @@ _Un curso para "entrenar el ojo" cazando fraudes_
 
 _Un curso para entender como funciona la red y poder localizar máquinas y servicios en ellas_
 
-* [Módulo de Ataque (BETA)](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F83_Numancia/F-83%20Numancia.%20Ataque.pdf?raw=true)
+* [Módulo de Ataque](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F83_Numancia/F-83%20Numancia.%20Ataque.pdf?raw=true)
 * Ejercicios del módulo de Ataque (_Proximamente_)
 * Módulo de Defensa (_Proximamente_)
 * Ejercicios del módulo de Defensa (_Proximamente_)
