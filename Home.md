@@ -96,6 +96,7 @@ _Un curso para entender como funciona la red y poder localizar máquinas y servi
 * [Curso completo](https://uniovix.uniovi.es/course/view.php?id=72)
 * [Canal de YouTube](https://www.youtube.com/@j.m.redondo8618/)
 * [Ejemplos desarrollados de ciberdelitos reales "True Crime"](https://github.com/jose-r-lopez/Fraudes-y-Timos/wiki)
+* [De la seguridad al éxito. La IA generativa, nicho para el emprendimiento](https://www.incibe.es/ed2026/materiales/de-la-seguridad-al-exito-la-ia-generativa-nicho-para-el-emprendimiento) (Versión extendida de la parte de ciberfraudes solamente, base para una futura microcredencial)
 
 ### A-21 "Poseidón": OSINT
 
