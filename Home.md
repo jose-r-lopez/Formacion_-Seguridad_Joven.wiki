@@ -1,4 +1,4 @@
-**¡Bienvenido al repositorio de materiales docentes de la Capacitación básica de la iniciativa "Cobra Kali"!**
+**¡Bienvenido al repositorio de materiales docentes de la Capacitación básica de la iniciativa "Asturian Navy"!**
 
 Aquí podrás encontrar todos los materiales divididos por niveles de esta iniciativa para dotar a todo el mundo que quiera, sin necesidad de conocimientos previos, de las capacidades necesarias para defenderse contra distintos ciberataques. La idea es trabajar en estas 5 capacidades
 
