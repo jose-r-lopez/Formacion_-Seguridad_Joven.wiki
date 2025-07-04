@@ -29,6 +29,16 @@ _Un curso donde se describirá la "fauna salvaje" que hay en Internet y otros pe
 ### 🚢 _F-31 "Descubierta"_: Investigar redes sociales (Disponible el 04/07/2025)
 _Un curso de técnicas de investigación para RRSS_
 
+**📚 Materiales del curso:**
+
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/F31_Descubierta/F31%20Descubierta.%20Redes%20Sociales.pdf?raw=true)
+* [Consejos generales del INCIBE](https://www.incibe.es/ciudadania/redes-sociales)
+* [Redes sociales y adolescencia (INCIBE)](https://www.incibe.es/menores/recursos/redes-sociales-en-la-adolescencia)
+
+**🎥 Videos del curso (en YouTube)**
+
+* Aún no disponibles
+
 ***
 
 ### 🚢 _R-01 "Dédalo"_: Configuración segura básica  (TBA)
