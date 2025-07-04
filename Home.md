@@ -26,7 +26,7 @@ _Un curso donde se describirá la "fauna salvaje" que hay en Internet y otros pe
 
 ***
 
-### 🚢 _F-31 "Descubierta"_: Investigar redes sociales (Disponible el 04/07/2025)
+### 🚢 _F-31 "Descubierta"_: Investigar redes sociales 
 _Un curso de técnicas de investigación para RRSS_
 
 **📚 Materiales del curso:**
