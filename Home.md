@@ -67,8 +67,15 @@ _Un curso para detectar webs problemáticas_
 
 ***
 
-### 🚢 _R-11 "Príncipe de Asturias"_: Introducción a la Virtualización (disponible el 11/07/2025)
+### 🚢 _R-11 "Príncipe de Asturias"_: Introducción a la Virtualización 
 _Un curso de creación y uso de máquinas virtuales_
+
+**📚 Materiales del curso:**
+
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/R11_Principe/R11%20Principe%20de%20Asturias.%20MVs.pdf?raw=true) 
+* [Una guía paso a paso sobre como montar una MV, para los que prefieran este formato](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/R11_Principe/R11%20Gu%C3%ADa%20paso%20a%20paso%20de%20creaci%C3%B3n%20de%20una%20m%C3%A1quina%20virtual.pdf?raw=true)
+
+**🎥 Videos del curso (en YouTube)**
 
 ***
 ***
