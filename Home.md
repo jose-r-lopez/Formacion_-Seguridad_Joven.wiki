@@ -55,9 +55,20 @@ _Un curso para entender las técnicas y tácticas de engaño de los cibercrimina
 
 ***
 
-### 🚢 _P-74 "Atalaya"_: Ataques contra personas (disponible el 18/07/2025)
+### 🚢 _P-74 "Atalaya"_: Ataques contra personas 
 
 _Un curso para pelear contra el ciberacoso_
+
+**📚 Materiales del curso:**
+
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/P74_Atalaya/P74%20Atalaya.%20Bullying.pdf?raw=true)
+* [Cyberbullying (INCIBE)](https://www.incibe.es/aprendeciberseguridad/cyberbullying)
+* [Ciberacoso Escolar (INCIBE)](https://www.incibe.es/menores/tematicas/ciberacoso)
+* [Tolerancia cero al ciberacoso (INCIBE)](https://www.incibe.es/menores/recursos/tolerancia-cero-al-ciberacoso)
+
+**🎥 Videos del curso (en YouTube)**
+
+* Aún no disponibles
 
 ***
 
