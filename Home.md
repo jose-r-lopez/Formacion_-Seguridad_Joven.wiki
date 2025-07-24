@@ -49,9 +49,22 @@ _Un curso que te demostrará que no hace falta mucho para tener un PC a punto_
 
 ## 2️⃣ Rango 2 (Marinero de Primera)
 
-### 🚢 _M-31 "Segura"_: Entendiendo la mente del crimen (disponible el 25/07/2025)
+### 🚢 _M-31 "Segura"_: Entendiendo la mente del crimen 
 
 _Un curso para entender las técnicas y tácticas de engaño de los cibercriminales_
+
+**📚 Materiales del curso:**
+
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/M31_Segura/M31%20SeguraLow.pdf?raw=true)
+* [Noticias del INCIBE para ciudadanía](https://www.incibe.es/ciudadania)
+* [Web para desmentir bulos](https://maldita.es/malditobulo/)
+* [Web para desmentir timos](https://maldita.es/timo/)
+* [Mi canal de YouTube, donde hablo de fraudes](https://www.youtube.com/@j.m.redondo8618/featured)
+
+
+**🎥 Videos del curso (en YouTube)**
+
+* Aún no disponibles
 
 ***
 
