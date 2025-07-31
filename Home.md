@@ -85,9 +85,18 @@ _Un curso para pelear contra el ciberacoso_
 
 ***
 
-### 🚢 _S-74 "Tramontana"_: Investigación de webs (disponible el 01/08/2025)
+### 🚢 _S-74 "Tramontana"_: Investigación de webs
 
 _Un curso para detectar webs problemáticas_
+
+**📚 Materiales del curso:**
+
+* [Presentación](https://github.com/jose-r-lopez/Formacion_-Seguridad_Joven/blob/main/S74_Tramontana/S74%20Tramontana.%20Investigar%20Webs.pdf?raw=true)
+* [Analiza la seguridad de tu web y protege tu empresa (INCIBE)](https://www.incibe.es/empresas/blog/analiza-seguridad-tu-web-y-protege-tu-empresa)
+
+**🎥 Videos del curso (en YouTube)**
+
+* Aún no disponibles
 
 ***
 
